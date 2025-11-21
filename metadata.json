@@ -1,0 +1,7 @@
+{
+  "name": "AdArbitrage AI",
+  "description": "Analyze and optimize ad campaigns by comparing PropellerAds costs with Kadam revenues using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
